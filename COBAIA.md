@@ -1,3 +1,3 @@
 # Cobaia
 
-Veja o [guia](docs/guia-que-nao-existe.md).
+Veja o [guia](README.md).
